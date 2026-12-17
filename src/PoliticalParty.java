@@ -65,11 +65,11 @@ public class PoliticalParty {
         this.region = region;
     }
 
-    public boolean isMainstream() {
+    public boolean getIsMainstream() {
         return isMainstream;
     }
 
-    public void setMainstream(boolean isMainstream) {
+    public void setIsMainstream(boolean isMainstream) {
         this.isMainstream = isMainstream;
     }
 

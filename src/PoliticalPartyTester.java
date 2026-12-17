@@ -17,7 +17,7 @@ public class PoliticalPartyTester {
                 "Pacific Northwest"
         );
 
-        regionalParty.setMainstream(true);
+        regionalParty.setIsMainstream(true);
         regionalParty.setLastElectionYear(2026);
         regionalParty.setVoteShare(8.5);
         regionalParty.setPartyStatus(new Status(true, false, 14500));
@@ -25,7 +25,7 @@ public class PoliticalPartyTester {
         System.out.println("Name: " + regionalParty.getName());
         System.out.println("Ideology: " + regionalParty.getIdeology());
         System.out.println("Region: " + regionalParty.getRegion());
-        System.out.println("Mainstream: " + regionalParty.isMainstream());
+        System.out.println("Mainstream: " + regionalParty.getIsMainstream());
         System.out.println("Last Election Year: " + regionalParty.getLastElectionYear());
         System.out.println("Vote Share: " + regionalParty.getVoteShare());
         System.out.println("Party Status: " + regionalParty.getPartyStatus());
